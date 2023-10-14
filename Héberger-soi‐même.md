@@ -5,7 +5,6 @@ Ces étapes permettent l'hébergement du bot Telegram, vous devrez aussi suivre 
 
 - [Node.js](https://nodejs.org/fr/) (version 18 ou supérieure)
 - Un compte [Telegram](https://telegram.org/)
-- Le token d'un bot Telegram (utiliser [BotFather](https://t.me/botfather))
 - Un compte [Supabase](https://supabase.com/dashboard/sign-in) (gratuit)
 - [Ffmpeg](https://ffmpeg.org/download.html) Pour traiter l'audio
 - [Python](https://www.python.org/downloads/) Pour la transcription des vocaux (facultatif)
@@ -26,6 +25,25 @@ Ces étapes permettent l'hébergement du bot Telegram, vous devrez aussi suivre 
 5. Une fois ces tables ajoutées et configurées avec les bonnes valeurs et les bons types, rendez-vous dans "Authentification" puis dans l'onglet "Policies".
 6. Ajoutez cette règle pour chaque table de votre base de données :
 ![image](https://github.com/el2zay/wikis/assets/41506568/d3d46d07-60ec-4609-b2c2-338d03cb97a9)
+
+## Création du bot Telegram.
+
+1. Commencez une conversation avec [BotFather](https://t.me/BotFather)
+2. Exécutez la commande /newbot et donnez un nom à votre bot et un pseudo unique. 
+> Gardez bien le token généré, sachez que ce token est privé et qu'il ne doit pas être dévoilé.
+
+3. Facultatif: Pour afficher le menu de commande faites dans BotFather la commande /setcommands, sélectionnez votre bot, puis collez le texte ci-dessous. 
+
+```
+voicemail - Ecouter le dernier vocal. 
+contact - Récupérer le numéro d’un contact. 
+createcontact - Créer un contact. 
+deletecontact - Supprimer un contact. 
+mynumber - Connaître votre numéro fixe.
+wps - Activer le wps. 
+logout - Déconnecter votre freebox au bot.
+```
+
 
 ## Installation
 
