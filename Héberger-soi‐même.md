@@ -6,8 +6,8 @@ Ces étapes permettent l'hébergement du bot Telegram, vous devrez aussi suivre 
 - [Node.js](https://nodejs.org/fr/) (version 18 ou supérieure)
 - Un compte [Telegram](https://telegram.org/)
 - Un compte [Supabase](https://supabase.com/dashboard/sign-in) (gratuit)
-- [Ffmpeg](https://ffmpeg.org/download.html) Pour traiter l'audio
-- [Python](https://www.python.org/downloads/) Pour la transcription des vocaux (facultatif)
+- [Ffmpeg](https://ffmpeg.org/download.html) pour traiter l'audio
+- [Python](https://www.python.org/downloads/) pour la transcription des vocaux (facultatif)
 
 ## Configurer la base de données
 
@@ -20,7 +20,7 @@ Ces étapes permettent l'hébergement du bot Telegram, vous devrez aussi suivre 
 
 `uniquecode` | `users` | `users`
 :----:|:----:|:----:
-![image](https://github.com/el2zay/wikis/assets/41506568/5798038d-0503-4aae-b9ed-8031ee6a6dc3) | ![image_2](https://github.com/el2zay/wikis/assets/41506568/bcb073cb-9e85-4e53-be5b-4e24e3ad1e4c) | ![image_3](https://github.com/el2zay/wikis/assets/41506568/a8a7aeed-0115-4512-b642-d60bc4da1454)
+![image](https://github.com/el2zay/wikis/assets/41506568/5798038d-0503-4aae-b9ed-8031ee6a6dc3) | ![image_2](https://github.com/el2zay/wikis/assets/41506568/bcb073cb-9e85-4e53-be5b-4e24e3ad1e4c) | ![image_3](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/2599aba8-783e-4374-9643-93f65ce5a74c)
 
 5. Une fois ces tables ajoutées et configurées avec les bonnes valeurs et les bons types, rendez-vous dans "Authentification" puis dans l'onglet "Policies".
 6. Ajoutez cette règle pour chaque table de votre base de données :
@@ -32,7 +32,7 @@ Ces étapes permettent l'hébergement du bot Telegram, vous devrez aussi suivre 
 2. Exécutez la commande /newbot et donnez un nom à votre bot et un pseudo unique. 
 > Gardez bien le token généré, sachez que ce token est privé et qu'il ne doit pas être dévoilé.
 
-3. Facultatif: Pour afficher le menu de commande faites dans BotFather la commande /setcommands, sélectionnez votre bot, puis collez le texte ci-dessous. 
+3. Facultatif : pour afficher le menu de commande, faites dans BotFather la commande /setcommands, sélectionnez votre bot, puis collez le texte ci-dessous. 
 
 ```
 voicemail - Ecouter le dernier vocal. 
@@ -43,7 +43,6 @@ mynumber - Connaître votre numéro fixe.
 wps - Activer le wps. 
 logout - Déconnecter votre freebox au bot.
 ```
-
 
 ## Installation
 
