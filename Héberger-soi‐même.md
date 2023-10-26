@@ -11,7 +11,7 @@ Ces étapes permettent l'hébergement du bot Telegram, vous devrez aussi suivre 
 
 ## Configurer la base de données
 
-> Cette base de donnée est commune pour le bot Telegram et l'API. Si vous avez déjà créer un projet Supabase, vous pouvez passer cette étape.
+> Cette base de donnée est commune pour le bot Telegram, le bot Discord et l'API. Si vous avez déjà créer un projet Supabase, vous pouvez passer cette étape.
 
 1. Rendez-vous le site de [Supabase](https://supabase.com/dashboard/sign-in) pour créer un compte.
 2. Créer un projet et rendez-vous dans les paramètres de celui-ci, puis dans l'onglet "API".
