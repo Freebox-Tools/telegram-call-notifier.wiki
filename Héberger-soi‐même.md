@@ -63,7 +63,7 @@ npm install
 BOT_TOKEN=token_du_bot_telegram # Token du bot Telegram, obtenu avec BotFather
 
 SUPABASE_LINK=https://****.supabase.co
-SUPABASE_PUBLIC_KEY=<longue clé d'accès l'API, privée contrairement à ce que le nom indique, permet un accès complet à la base de données, voir la partie sur Supabase>
+SUPABASE_PUBLIC_KEY=<longue clé d'accès à l'API, privée contrairement à ce que le nom indique, permet un accès complet à la base de données, voir la partie sur Supabase>
 ```
 
 4. Lancer le bot
