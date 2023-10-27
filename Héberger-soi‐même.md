@@ -16,11 +16,12 @@ Ces étapes permettent l'hébergement du bot Telegram, vous devrez aussi suivre 
 1. Rendez-vous le site de [Supabase](https://supabase.com/dashboard/sign-in) pour créer un compte.
 2. Créer un projet et rendez-vous dans les paramètres de celui-ci, puis dans l'onglet "API".
 3. Vous pourrez noter les informations suivantes : URL du projet, clé "anon public".
-4. Rendez-vous ensuite dans "Table editor" et créer les 2 tables suivantes :
+4. Rendez-vous ensuite dans "Table editor" et créer les 3 tables suivantes :
 
-`uniquecode` | `users` | `users`
-:----:|:----:|:----:
-![image](https://github.com/el2zay/wikis/assets/41506568/5798038d-0503-4aae-b9ed-8031ee6a6dc3) | ![image_2](https://github.com/el2zay/wikis/assets/41506568/bcb073cb-9e85-4e53-be5b-4e24e3ad1e4c) | ![image_3](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/2599aba8-783e-4374-9643-93f65ce5a74c)
+`uniquecode` | `users` | `users` | `status`
+:----:|:----:|:----:|:----:
+![image](https://github.com/el2zay/wikis/assets/41506568/5798038d-0503-4aae-b9ed-8031ee6a6dc3) | ![image_2](https://github.com/el2zay/wikis/assets/41506568/bcb073cb-9e85-4e53-be5b-4e24e3ad1e4c) | ![image_3](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/2599aba8-783e-4374-9643-93f65ce5a74c) | ![image_4](https://github.com/Freebox-Tools/telegram-call-notifier/assets/41506568/9f0687c9-9bc0-4dd0-8725-bde01f408723)
+
 
 5. Une fois ces tables ajoutées et configurées avec les bonnes valeurs et les bons types, rendez-vous dans "Authentification" puis dans l'onglet "Policies".
 6. Ajoutez cette règle pour chaque table de votre base de données :
